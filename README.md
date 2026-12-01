@@ -1,10 +1,12 @@
 # Gearmulator MTS-ESP
 
-Experimental microtonal versions of **NodalRed2x**, **JE8086**, and **OsTIrus**, based on Gearmulator 2.2.28. Global MTS-ESP tuning follows chords and held notes.
+Experimental microtonal versions of **NodalRed2x**, **JE8086**, and **OsTIrus**, based on a Gearmulator development snapshot from shortly before the 2.2.28 release (upstream revision [`83480f3`](https://github.com/dsp56300/gearmulator/commit/83480f3cf64390524cbbfad40bd7575c2bb017b4)). Global MTS-ESP tuning follows chords and held notes.
+
+Not an official Gearmulator release: please report problems with these builds here, not to The Usual Suspects. The repository is kept as it is, and no further builds are planned.
 
 ## Mac downloads
 
-**[Download the latest test release](https://github.com/SpacekidLabs/gearmulator-mts-esp/releases/tag/v0.1.0-mts-test)**
+**[The test version, v0.1.0-mts-test](https://github.com/SpacekidLabs/gearmulator-mts-esp/releases/tag/v0.1.0-mts-test)**
 
 Apple Silicon (arm64), macOS 11+, AU and VST3. Native hosts only; no Intel build.
 
@@ -22,4 +24,4 @@ Dependencies are vendored. Source packages omit development notes and local firm
 
 ## Credits and licenses
 
-Gearmulator by The Usual Suspects; MTS-ESP by ODDSound. This is a modified experimental build, with separate names and plug-in IDs. See [licenses](Licenses) and the original notices retained throughout the source.
+Gearmulator by The Usual Suspects; MTS-ESP by ODDSound. This is a modified experimental build, with separate names and plug-in IDs. Gearmulator and these changes are under the [GNU GPL, version 3](LICENSE). See [licenses](Licenses) and the original notices retained throughout the source.

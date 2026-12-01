@@ -6,7 +6,7 @@ Requires **Apple Silicon**, **macOS 11+**, and a native arm64 DAW. Intel/Rosetta
 ### Install and use
 
 1. Quit your DAW. Copy `.component` bundles to `~/Library/Audio/Plug-Ins/Components/` and `.vst3` bundles to `~/Library/Audio/Plug-Ins/VST3/`.
-2. Supply your own compatible firmware; see [firmware requirements and installation](https://github.com/SpacekidLabs/Gearmulator_MTS-ESP_test/blob/main/INSTALL.txt).
+2. Supply your own compatible firmware; see [firmware requirements and installation](https://github.com/SpacekidLabs/gearmulator-mts-esp/blob/main/INSTALL.txt).
 3. Restart/rescan the DAW and load the instrument named **MTS Test**.
 4. Load an MTS-ESP master and choose a tuning. Chords and held notes follow the global table automatically.
 
@@ -18,4 +18,4 @@ One global 128-note tuning table. No per-channel tables, unmapped-key filtering,
 
 All six Release targets built successfully; packaged arm64 binaries and signatures verified. JE8086 tuning checks passed. SHA-256 checksums accompany the downloads.
 
-[Complete corresponding source and build instructions](https://github.com/SpacekidLabs/Gearmulator_MTS-ESP_test/tree/v0.1.0-mts-test/Source) are included in this repository and GitHub's source archives. Gearmulator and third-party licenses/copyright notices are retained. Credits: The Usual Suspects and ODDSound.
+[Complete corresponding source and build instructions](https://github.com/SpacekidLabs/gearmulator-mts-esp/tree/v0.1.0-mts-test/Source) are included in this repository and GitHub's source archives. Gearmulator and third-party licenses/copyright notices are retained. Credits: The Usual Suspects and ODDSound.
