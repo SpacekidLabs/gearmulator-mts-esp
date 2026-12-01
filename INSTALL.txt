@@ -37,8 +37,8 @@ One global 128-note tuning table; no per-channel tuning, unmapped-key
 filtering, MTS SysEx input, or DSPBridge tuning. JE8086 has one-cent pitch
 resolution. OsTIrus adds tuning after native glide and limits requested
 pitches to MIDI 0–127. Native modulation, detune and pitch bend remain active.
-Automated firmware/render checks were performed during development;
-complete musical regression and testing in every DAW are not complete.
+Automated firmware/render checks were performed during development.
+Musical testing is complete; not every DAW has been tested.
 
 SOURCE AND CREDITS
 Based on Gearmulator by The Usual Suspects, upstream revision

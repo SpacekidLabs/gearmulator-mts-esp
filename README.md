@@ -14,7 +14,7 @@ Apple Silicon (arm64), macOS 11+, AU and VST3. Native hosts only; no Intel build
 - [JE8086 MTS Test](https://github.com/SpacekidLabs/gearmulator-mts-esp/raw/refs/tags/v0.1.0-mts-test/Downloads/JE8086-MTS-Test-macOS-arm64.zip)
 - [OsTIrus MTS Test](https://github.com/SpacekidLabs/gearmulator-mts-esp/raw/refs/tags/v0.1.0-mts-test/Downloads/OsTIrus-MTS-Test-macOS-arm64.zip)
 
-See [installation and firmware requirements](INSTALL.txt). You must supply compatible firmware; ROMs and personal presets are not included. These developer builds are ad-hoc signed and not notarized. Full musical/DAW regression testing remains incomplete.
+See [installation and firmware requirements](INSTALL.txt). You must supply compatible firmware; ROMs and personal presets are not included. These developer builds are ad-hoc signed and not notarized. Musical testing is complete; not every DAW has been tested.
 
 ## Build and source
 

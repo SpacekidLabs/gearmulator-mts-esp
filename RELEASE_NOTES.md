@@ -14,7 +14,7 @@ No ROMs or personal presets are distributed. NodalRed2x requires the verified No
 
 ### Scope and validation
 
-One global 128-note tuning table. No per-channel tables, unmapped-key filtering, MTS SysEx input, or DSPBridge tuning. These are experimental, ad-hoc signed builds, not notarized releases. Full musical and DAW regression testing remains incomplete.
+One global 128-note tuning table. No per-channel tables, unmapped-key filtering, MTS SysEx input, or DSPBridge tuning. These are experimental, ad-hoc signed builds, not notarized releases. Musical testing is complete; not every DAW has been tested.
 
 All six Release targets built successfully; packaged arm64 binaries and signatures verified. JE8086 tuning checks passed. SHA-256 checksums accompany the downloads.
 
