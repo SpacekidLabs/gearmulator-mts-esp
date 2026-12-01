@@ -24,4 +24,4 @@ Dependencies are vendored. Source packages omit development notes and local firm
 
 ## Credits and licenses
 
-Gearmulator by The Usual Suspects; MTS-ESP by ODDSound. This is a modified experimental build, with separate names and plug-in IDs. Gearmulator and these changes are under the [GNU GPL, version 3](LICENSE). See [licenses](Licenses) and the original notices retained throughout the source.
+Gearmulator by The Usual Suspects; MTS-ESP by ODDSound; MTS-ESP support in these instruments by [SpaceKidLabs](https://spacekidlabs.com). This is a modified experimental build, with separate names and plug-in IDs. Gearmulator and these changes are under the [GNU GPL, version 3](LICENSE). See [licenses](Licenses) and the original notices retained throughout the source.

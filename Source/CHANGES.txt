@@ -1,6 +1,7 @@
 Modified Gearmulator snapshot, 2026-11-12
 
-Global MTS-ESP tuning support added to NodalRed2x, JE8086 and OsTIrus.
+Global MTS-ESP tuning support added to NodalRed2x, JE8086 and OsTIrus
+by SpaceKidLabs.
 Product names and plug-in IDs differ from the original releases.
 
 Main tuning implementation:
